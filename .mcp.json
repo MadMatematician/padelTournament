@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/usr/bin/php8.4",
+                "/mnt/c/Users/g.logrande/Documents/PadelTournamentsHandler/torneo-padel/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
